@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>My Portal Store</h1>
+    <div id="loading" class="loading">Loading files...</div>
+    <div id="error" class="error" style="display: none;"></div>
+    <table id="fileTable" style="display: none;">
+        <thead>
+            <tr>
+                <th>Version</th>
+                <th>Uploaded Date</th>
+                <th>Size</th>
+                <th>Download</th>
+                <th>View</th>
+            </tr>
+        </thead>
+        <tbody id="fileList">
+        </tbody>
+    </table>
+
+    <div id="uploadInfo" class="upload-info" style="display: none;">
+        <strong>Upload Files:</strong>
+        <a href="#" id="uploadLink" target="_blank">Go to MinIO Console</a>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

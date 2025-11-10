@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #FFFFFF;
+}
+
+h1 {
+    color: #808080;
+    text-align: center;
+    padding: 20px;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    background-color: #FFFFFF;
+    border-collapse: collapse;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+    border: 1px solid #808080;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #808080;
+    color: #808080;
+}
+
+th {
+    background-color: #A50040;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+tr:hover {
+    background-color: #f5f5f5;
+}
+
+.download-btn {
+    background-color: #A50040;
+    color: #FFFFFF;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.download-btn:hover {
+    background-color: #0000CC;
+}
+
+.view-btn {
+    background-color: #FFFFFF;
+    color: #A50040;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 4px;
+    display: inline-block;
+    border: 2px solid #A50040;
+}
+
+.view-btn:hover {
+    background-color: #A50040;
+    color: #FFFFFF;
+}
+
+.loading {
+    text-align: center;
+    padding: 40px;
+    color: #808080;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.error {
+    color: #808080;
+    padding: 20px;
+    background-color: #FFFFFF;
+    border: 2px solid #A50040;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+
+.file-size {
+    color: #808080;
+    font-size: 0.9em;
+}
+
+.upload-info {
+    background-color: #FFFFFF;
+    border: 2px solid #A50040;
+    border-radius: 4px;
+    padding: 15px;
+    margin-top: 20px;
+    text-align: center;
+    color: #808080;
+}
+
+.upload-info a {
+    color: #A50040;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.upload-info a:hover {
+    text-decoration: underline;
+    color: #0000CC;
+}
