@@ -86,75 +86,43 @@ This script will prompt you for all required values and automatically update:
 
 ### 1. Generate SSL Certificates
 ```bash
-
-chmod +x generate-ssl-cert.sh```bash
-
+chmod +x generate-ssl-cert.sh
 ./generate-ssl-cert.shchmod +x generate-ssl-cert.sh
-
-```./generate-ssl-cert.sh
 
 ```
 
 This creates self-signed certificates for:
-
 - your-domain.comThis creates self-signed certificates for:
-
 - your-alternate-domain.com- your-domain.com
-
 - your-alternate-domain.com
 
 ### 2. Configure Environment Variables
-
 Create/update the `.env` file:
-
 Update the `.env` file with strong credentials:
 
 ```bash
-
-MINIO_ROOT_USER=your-username```bash
-
+MINIO_ROOT_USER=your-username
 MINIO_ROOT_PASSWORD=your-secure-passwordMINIO_ROOT_USER=your-username
-
 MINIO_BUCKET_NAME=your-bucket-nameMINIO_ROOT_PASSWORD=your-secure-password
-
-```MINIO_BUCKET_NAME=your-bucket-name
-
+MINIO_BUCKET_NAME=your-bucket-name
 ```
-
-**Important**: Change the default password before deploying!
-
 **Important**: Change the default password before deploying!
 
 ### 3. Start the Services
-
 ```bash
-
-docker-compose up -d```bash
-
-```docker-compose up -d
-
+docker-compose up -d
 ```
-
 This will:
-
 - Start MinIO object storage serverThis will:
-
 - Automatically create the `your-bucket-name` bucket with public read access- Start MinIO object storage server
-
 - Start Nginx reverse proxy with HTTPS- Automatically create the `your-bucket-name` bucket with public read access
-
 - Build and start the zip-service for ZIP downloads
 
 ### 4. Access the Services- Start Nginx reverse proxy with HTTPS
-
 - **Documentation Portal (HTTPS)**: https://your-domain.com or https://your-alternate-domain.com### 4. Access the Services
-
 - **Documentation Portal (HTTP)**: http://your-domain.com (redirects to HTTPS)
-
 - **MinIO Console (HTTPS)**: https://your-domain.com:9001- **Website (HTTPS)**: https://your-domain.com or https://your-alternate-domain.com
-
 - **Health Check**: https://your-domain.com/health- **Website (HTTP)**: http://your-domain.com (redirects to HTTPS)
-
 - **MinIO Console (HTTPS)**: https://your-domain.com:9001
 
 ### 5. Upload MinIO
